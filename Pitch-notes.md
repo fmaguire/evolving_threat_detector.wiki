@@ -17,6 +17,6 @@ Slide 5
 * Newly detected emerging resistances will also be disseminated in a publicly accessible manner. Thus, they can be fed into curated news services to reach specialists, journalists, and the wider public. 
 
 Slide 6
-* The potential impact of ETD is wide-reaching. 
+* The potential impact of ETD is wide-reaching, and encompasses all of one health. 
 * It will greatly improve surveillance efforts, and consequently help guide antimicrobial stewardship and clinical decision-making. 
-* Public health professionals and the clinicians and veterinarians will have a more complete picture of emerging AMR in the areas where they live and work. 
+* Public health professionals, clinicians, and veterinarians will have a more complete picture of emerging AMR in the areas where they live and work. 
