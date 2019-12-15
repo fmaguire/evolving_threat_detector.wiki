@@ -13,7 +13,7 @@ Slide 4
 
 Slide 5
 * This simple first page is supplemented by a detailed presentation and analyses of spatiotemporal, evolutionary, and gene mobility factors, as well as resistance patterns. 
-* These reports can be stored locally and shared between public health professionals who may leverage the results presented in their work. 
+* These reports can be stored locally and shared between public health professionals who may use the results in their day-to-day work. 
 * Newly detected emerging resistances will also be disseminated in a publicly accessible manner. Thus, they can be fed into curated news services to reach specialists, journalists, and the wider public. 
 
 Slide 6
