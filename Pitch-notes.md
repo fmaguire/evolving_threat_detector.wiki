@@ -13,10 +13,11 @@ Slide 4
 
 Slide 5
 * This simple first page is followed by a detailed presentation and analyses of spatiotemporal, evolutionary, and gene mobility factors, as well as resistance patterns. 
-* These reports can be stored locally and shared between public health professionals who will incorporate them into their day-to-day work. 
+* These reports can be downloaded, stored locally, and shared between public health professionals who will incorporate them into their day-to-day work. 
+* Public health professionals, clinicians, and veterinarians will have a more complete picture of emerging AMR in the areas where they live and work. 
 * Newly detected emerging resistances will also be disseminated in a publicly accessible manner. Thus, they can be fed into curated news services to reach specialists, journalists, and the wider public. 
+
 
 Slide 6
 * The potential impact of ETD is wide-reaching, and encompasses all of one health. 
 * It will greatly improve surveillance efforts, and consequently help guide antimicrobial stewardship and clinical decision-making. 
-* Public health professionals, clinicians, and veterinarians will have a more complete picture of emerging AMR in the areas where they live and work. 
