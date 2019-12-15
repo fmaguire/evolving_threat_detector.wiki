@@ -20,4 +20,5 @@ Slide 5
 
 Slide 6
 * The potential impact of ETD is wide-reaching, and encompasses all of one health. 
+* Human health, agriculture, and animal health professionals already use CARD and will greatly benefit from the additional analyses offered by ETD. 
 * It will greatly improve surveillance efforts, and consequently help guide antimicrobial stewardship and clinical decision-making. 
