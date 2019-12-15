@@ -6,7 +6,7 @@ Slide 2
 Slide 3
 
 Slide 4
-* For every isolate submitted, ETD will generate an automated report highlighting emerging AMR genes and resistance mutations for that bacteria. 
+* For every isolate submitted, ETD will generate an automated report highlighting emerging AMR genes and resistance mutations for that bacteria in real-time. 
 * The report will present factors such as the resistance mechanism, drug class, and gene location affected. 
 * In addition, it will provide qualitative assessments of outbreak risk and import probability. 
 * This information can help public health consider whether this isolate or related samples require additional investigation. 
